@@ -1,0 +1,116 @@
+
+body {
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.container{
+    padding: 50px;
+
+}
+.sec-one{
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+.sec-one__contact{
+    background-color: orangered;
+    color: black;
+    padding: 3px;
+    text-decoration: none;
+}
+.sec-one__name{
+    font-size: 60px;
+}
+.sec-two,.sec-three,.sec-four,.sec-five,.sec-six,.sec-seven{
+    margin-top: 20px;
+
+}
+.sec-seven{
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+.sec-seven__linkidin a{
+    text-decoration: none;
+    color: skyblue;
+}
+.sec-four__technologies li{
+    list-style: none;
+}
+.sec-three{
+    background-color: yellowgreen;
+    padding: 20px;
+    display: inline-block;
+    border-radius: 10px;
+    height: 400px;
+    vertical-align: top;
+    
+     
+}
+.sec-four{
+    background-color: orange;
+    padding: 20px;
+    display: inline-block;
+    border-radius: 10px;
+    height: 400px;
+    vertical-align: top;
+
+}
+
+.con--one{
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+.con--one__name{
+    color: orange;
+    font-size: 60px;
+}
+.con--three{
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+.con--three__socialmedia a{
+    color: skyblue;
+    text-decoration: none;
+}
+.con--three__sanjay{
+    color: red;
+}
+.con-one__contact{
+     background-color: orangered;
+    color: black;
+    padding: 3px;
+    text-decoration: none;
+    
+}
+.con--one__title{
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+.con--two{
+    margin: 20px;
+}
+.con--two__input,.con--two__textarea,.con--two__submit{
+    margin-top:10px ;
+}
+.con--two__input{
+    border: none;
+    border-bottom: solid black 1px;
+    padding: 10px;
+
+}
+.con--two__textarea{
+    padding: 10px;
+    border: none;
+    border-bottom: solid black 1px;
+}
+.con--two__submit{
+    background-color: black;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+}
